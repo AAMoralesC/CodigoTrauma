@@ -1,0 +1,1 @@
+[31-Oct-2023 17:24:07 America/Santiago] PHP Deprecated:  Methods with the same name as their class will not be constructors in a future version of PHP; clsConexion has a deprecated constructor in /home/cto81888/public_html/codtrauma/app/clases/clsConexion.php on line 2

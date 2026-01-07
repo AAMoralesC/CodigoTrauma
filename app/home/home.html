@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="../../img/icono.png" />
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../../css/estilo_home.css" rel="stylesheet" type="text/css">
+</head>
+<body class="fondo-degradado">
+
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background: linear-gradient(to bottom, #3498db, #87ceeb);">
+        <div class="container d-flex align-items-center">
+            <a class="navbar-brand" href="../home/">
+                <img src="../../img/su_logo.png" width="125px" height="60px" alt="Logo">
+            </a>
+            <h2 class="navbar-text text-white ms-3"><b>Bienvenido, {usuario}!</b></h2> <!-- Agregamos un espacio a la izquierda (ms-3) -->
+            
+            <div class="text-end d-flex align-items-center ms-auto"> <!-- Utilizamos ms-auto para alinear a la derecha -->
+                <a href="../registro_user/" id="btn-registro" class="btn btn-success me-2" style="visibility: {oculta};"><b>Registro de usuario</b></a>
+                <a href="../cerrarSession.php" id="btn-cerrar" class="btn btn-success"><b>Cerrar sesión</b></a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container mt-5">
+            <div class="row justify-content-center">
+
+                <!-- 1 -->
+                <div class="col-lg-4 col-md-12 mb-3">
+                    <div class="d-flex justify-content-center">
+                        <div class="card">
+                            <img src="../../img/fono.png" class="card-img-top" alt="Imagen 1">
+                            <div class="card-body">
+                                <h5 class="card-title">Registro de Emergencias médicas</h5>
+                                <p class="card-text">Realiza el registro de una emergencia medica.</p>
+                                <a href="../registro_emergencia/" id="btn-registrar-emer" class="btn btn-primary">Registrar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="col-lg-4 col-md-12 mb-3">
+                    <div class="d-flex justify-content-center">
+                        <div class="card">
+                            <img src="../../img/registro_emergencia.png" class="card-img-top" alt="Imagen 2">
+                            <div class="card-body">
+                                <h5 class="card-title">Listado de Emergencias médicas</h5>
+                                <p class="card-text">Revisa los registros de emergencias y da un seguimiento.</p>
+                                <a href="../seguimiento/" class="btn btn-primary" id="btn-listado">Ver listado</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="col-lg-4 col-md-12 mb-3">
+                    <div class="d-flex justify-content-center">
+                        <div class="card">
+                            <img src="../../img/alerta.png" class="card-img-top" alt="Imagen 2">
+                            <div class="card-body">
+                                <h5 class="card-title">Conformación de turnos</h5>
+                                <p class="card-text">Organiza los grupos de emergencia médica para las alertas.</p>
+                                <a href="../turnos/" class="btn btn-primary" id="btn-turnos">Ver grupos</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="mb-5"></div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-p34f1UUtsS3wqzfto5wAAmdvj+osOnFyQFpp4Ua3gs/ZVWx6oOypYoCJhGGScy+8" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-p34f1UUtsS3wqzfto5wAAmdvj+osOnFyQFpp4Ua3gs/ZVWx6oOypYoCJhGGScy+8" crossorigin="anonymous"></script> 
+</body>
+</html>
